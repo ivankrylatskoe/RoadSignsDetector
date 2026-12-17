@@ -97,10 +97,10 @@ alt="Демонстрация работы приложения" width="640" hei
 Результаты обучения нейросетей
 ---
 ### Object detection
-* Precision: 0.968
-* Recall: 0.983
-* mAP@.5: 0.993
-* mAP@.5:.95: 0.904
+* Precision: 0.969
+* Recall: 0.949
+* mAP@.5: 0.985
+* mAP@.5:.95: 0.855
 
 См. также [приложение](#appendix--приложение).
 
@@ -227,10 +227,10 @@ For the classification neural network, additional training has been also perform
 Neural network training results
 ---
 ### Object detection
-* Precision: 0.968
-* Recall: 0.983
-* mAP@.5: 0.993
-* mAP@.5:.95: 0.904
+* Precision: 0.969
+* Recall: 0.949
+* mAP@.5: 0.985
+* mAP@.5:.95: 0.855
  
 See also [appendix](#appendix--приложение).
 
